@@ -1,0 +1,131 @@
+How to use this Starter Pack
+
+- You need to have a blender version between 2.73 and 2.79 (2.79b recommended)
+- Open the following folder:
+  C:\Users\[username]\AppData\Roaming\Blender Foundation\Blender
+  (If you don't have it, open blender, go to File > User Preferences then click
+  on Save User Settings to create the folder, then close Blender)
+- Select your current version's folder, for example "2.79", and make a
+  duplicate of it for backup reasons
+- Delete the two folders inside and copy the ones from this pack
+- Done, you can open Blender now
+
+
+Tips
+
+- If you want to customize the default layout or settings, just press Ctrl-U to
+  save your changes into the startup file
+- If you already have a custom layout or set of settings you want to keep,
+  avoid copying the "config" folder and only copy the "scripts" folder
+
+
+Changelog
+
+27/03/24 - Version 5.1
+- Set the "Limit selection to visible" edit mode setting back to disabled by
+  default. If you need it, you can enable it and use Ctrl-U to keep it on.
+
+26/03/24 - Version 5.0
+- Replaced the included plugins for PES Pre-Fox files (.model) with a new
+  experimental version 0.3.0 which upgrades the experience to a level close
+  to that of the FMDL plugin.
+- Set the "Limit selection to visible" edit mode setting enabled by default.
+  This makes stuff easier to see, but you'll need to switch to wireframe view
+  if you need to select an entire mesh using Box select (B).
+- Modified GIFtoPES to have it install its dependencies automatically.
+- Included an alternative version of GIFtoPES, without dependencies.
+  Use it only if the main version doesn't work for you.
+  You can switch to it by deleting the "GIFtoPES" folder inside scripts/addons
+  and renaming "GIFtoPES no deps" to "GIFtoPES" then restarting blender.
+  If you get an error when importing a gif with it, try resaving it on gimp.
+- Changed the default maximum render distance from 1km to 15km, needed to show
+  large stadiums properly.
+
+10/02/24 - Version 4.2
+- Updated the tips on the readme.
+- Changed the theme to a dark theme.
+  If you don't like it you can revert with
+  File > User Preferences > Themes > Reset > Save
+- Added an Info panel above the UV panel to the layout, which helps keep track
+  of whether a model has been exported correctly.
+- Included new "GIFtoPES" plugin for converting gif files into a mesh formatted
+  for easy exporting. To use it:
+  * First point it to wherever you've installed python, this only needs to be
+    done once. Restart blender afterwards.
+  * Select a gif, a new mesh and texture will be created.
+  * On the texture panel, go to Image > Save As Image to save it as png.
+  * Convert the png to dds with Paint.net and use that as the texture.
+  * Set the proper texture filename of the mesh and export it as usual.
+  Keep in mind the height*width of the gif must not exceed 16k.
+- Updated the included plugin for MMD models to 1.0.1 by UuuNyaa, the last
+  version before support for Blender 2.79 was dropped.
+- Modified the MMD plugin to have it avoid importing rigid bodies (Physics)
+  by default.
+- Updated the included plugin for Source models to 2.10.2, the last version
+  before support for Blender 2.79 was dropped.
+- Enabled the "duplicate material data" setting on User Preferences > Editing.
+  This setting makes materials get duplicated when you duplicate a mesh.
+  Textures will still need to be duplicated manually.
+
+14/10/23 - Version 4.1
+- Updated the included plugin for PES FMDL files to 0.7.1. Plugin changelog:
+  * Added antiblur support for uvscroll-based shaders.
+  * Fixed interpretation of non-square fmdl textures.
+  * Fixed shadow flag 128 in blin material presets.
+
+18/06/21 - Version 4.0
+- Updated the included plugin for PES FMDL files to 0.7.0. Plugin changelog:
+  * Added automatic antiblur mesh generation functionality.
+  * Updated shader preset support.
+
+06/06/21 - Version 3.5
+- Updated the included plugin for PES FMDL files to 0.6.2. Plugin changelog:
+  * Fixed dummy normal map and specular map filenames in material presets.
+
+25/05/21 - Version 3.4
+- Updated the included plugin for PES FMDL files to 0.6.1. Plugin changelog:
+  * Plugin can now edit stadium pitch models.
+  * Added support for high precision UV coordinates for models with very large
+    textures.
+- Disabled the Auto-Normalize setting
+- Set the default threshold for the PES FMDL plugin's Select Underweight
+  Vertices tool to 0.99
+
+11/10/20 - Version 3.3
+- Updated the included plugin for MMD PMX files to 0.7.0
+
+05/10/20 - Version 3.2
+- Updated the included plugin for PES FMDL files to 0.5.2
+
+05/10/20 - Version 3.1
+- Updated the included plugin for PES FMDL files to 0.5.1
+- Added a Text Editor panel to display the Export Summary after exporting an
+  FMDL file
+- Set the Backface Culling and Textured Solid settings enabled by default
+- Changed the default viewport shading type to Solid view, most of the models
+  made nowadays use regular shading
+- Changed the Alt-Z shortcut's behavior back to switch between Texture and
+  Solid view modes, the textures autoimported by the FMDL plugin are now
+  visible on Texture and Solid view mode
+- Changed the Shift-Z shortcut's behavior to switch between Material and Solid
+  view modes instead of Texture and Solid
+
+29/08/20 - Version 3.0
+- Included new plugin for PES18/19 FMDL files
+- Included new plugin for importing PES .model files with proper scaling and
+  vertex group naming, making it easier to port them to FMDL
+- Rearranged the new panels provided by the FMDL plugin to avoid having to
+  scroll down all the time
+- Changed the default viewport shading type to Material view, the textures
+  autoimported by the FMDL plugin are only visible on that view mode
+- Changed the Alt-Z shortcut's behavior to switch between Material and Solid
+  view modes instead of Texture and Solid
+- Added a new Shift-Z shortcut to switch between Texture and Solid view modes
+
+23/05/17 - Version 2.0
+- Replaced the plugin for PES .model files with a new version with weight paint
+  support, working on blender 2.73+
+
+05/04/17 - Version 1.0
+- Pack for blender 2.69/2.71 with lots of plugins, including one for PES16/17
+  .model files
